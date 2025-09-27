@@ -1,0 +1,2 @@
+{"idPatient": "1004917032", "idDoctor": "1092852182", "date": "22 de septiembre", "hour": "10"}
+{"idPatient": "77777", "idDoctor": "1144076225", "date": "31/12/2025", "hour": "11:58 pm"}

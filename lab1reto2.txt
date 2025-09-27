@@ -1,0 +1,3 @@
+{"name": "Miguel Jimenez", "id": "1004917032", "password": "mian", "rol": "paciente"}
+{"name": "pepito", "id": "45646", "password": "66546", "rol": "medico"}
+{"name": "Alexander Lopez Parrado ", "id": "7777", "password": "543210", "rol": "paciente"}
